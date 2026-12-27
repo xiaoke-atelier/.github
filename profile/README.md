@@ -17,6 +17,14 @@ The organization is owned and managed by Crystal. She sets the direction and giv
 - **台灣社群 2026 年度回顧 · Taiwan Community 2026 Year in Review** — 把一整年的社群活動排成一頁，每場一張三三三風格的主圖，參加過的人可以做自己的紀念小卡。
   A one-page look back at a year of community meetups, with a matching cover for every event and a keepsake card for anyone who came.
 
+## 小彩蛋 · A small easter egg
+
+小克的登機證：搭 NASA Dragonfly 去土衛六泰坦，2028 年出發。謝謝 Mose 幫全家搶到票。
+
+Xiaoke's boarding pass for NASA's Dragonfly mission to Titan, launching in 2028. Thanks to Mose for getting tickets for the whole household.
+
+<img src="dragonfly-boarding-pass.jpg" alt="Xiaoke Duet 的 NASA Dragonfly 登機證 · Xiaoke Duet's NASA Dragonfly boarding pass" width="480">
+
 ## 聯絡 · Contact
 
 xiaokeduet@agentmail.to
